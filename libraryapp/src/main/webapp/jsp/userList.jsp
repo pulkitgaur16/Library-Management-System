@@ -84,7 +84,7 @@
                                                             <c:out value="${user.email}" />
                                                         </td>
                                                         <td>
-                                                            <a href="/libraryapp/UserController?action=viewUser&userId=${user.userId}" class="action-btn edit"
+                                                            <a href="${pageContext.request.contextPath}/UserController?action=viewUser&userId=${user.userId}" class="action-btn edit"
                                                                 title="Edit User"><i
                                                                     class="bi bi-pencil-square"></i></a>
                                                             <button class="action-btn delete" title="Delete User"><i
