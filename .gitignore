@@ -1,0 +1,32 @@
+# Maven & Java build outputs
+**/target/
+**/bin/
+**/build/
+*.class
+*.war
+*.ear
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# Secrets & local environment files
+.env
+.env.*
+*local.properties
+
+# IDE configurations (VS Code, Eclipse, IntelliJ)
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+.idea/
+*.iml
+*.sw?
+
+# Logs & local folders
+*.log
+lib-local/
+
+# OS metadata
+Thumbs.db
+.DS_Store
