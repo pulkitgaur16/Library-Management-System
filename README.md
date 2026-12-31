@@ -244,15 +244,18 @@ to create all required tables.
 
 ### 3. Configure Database
 
-Update your JDBC connection details inside your database utility class.
+Database credentials are loaded via environment variables in `DbUtil.java` (never hardcoded). Set the following environment variables locally (or in your cloud platform's dashboard):
 
-```java
-URL = jdbc:mysql://localhost:3306/library_db
-
-Username = your_username
-
-Password = your_password
+```bash
+MYSQLHOST=localhost
+MYSQLPORT=3306
+MYSQLDATABASE=library_db
+MYSQLUSER=root
+MYSQLPASSWORD=your_local_password
+MYSQL_USE_SSL=false
 ```
+
+> **Local dev shortcut:** `MYSQLHOST` (`localhost`), `MYSQLPORT` (`3306`), `MYSQLDATABASE` (`library_db`), `MYSQLUSER` (`root`), and `MYSQL_USE_SSL` (`false`) fall back to these defaults automatically—locally you only need to set `MYSQLPASSWORD`.
 
 ---
 
