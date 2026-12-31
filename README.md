@@ -23,6 +23,24 @@ This project demonstrates my understanding of Java web application development u
 
 ---
 
+## 🌐 Live Demo
+
+**Live App:** [Open Library Management System](https://library-management-system-production-2c964e8e.up.railway.app)
+
+> **Note:** Hosted on Railway's serverless free tier—if the container has been idle, the initial page load may take ~10–20 seconds while it wakes up.
+
+### 🔑 Demo Credentials
+
+Use the pre-seeded administrator account to explore the dashboard, manage books/members, and test issue/return workflows:
+
+| Role | Email / Username | Password |
+| :--- | :--- | :--- |
+| **Admin** | `admin@library.com` | `admin123` |
+
+*(Shared demo database—feel free to add, edit, or issue sample records to test live MySQL persistence.)*
+
+---
+
 ## 🎥 Demo
 
 <p align="center">
@@ -288,19 +306,6 @@ Open:
 ```
 http://localhost:8080/libraryapp
 ```
-
----
-
-## 🔑 Demo Credentials
-
-Use the following administrator account after completing the setup.
-
-| Field | Value |
-|------|------|
-| **Username** | `admin@library.com` |
-| **Password** | `admin123` |
-
-> **Note:** This application currently supports a single administrator account for managing library operations. Additional authentication and role-based access can be implemented in future enhancements.
 
 ---
 
